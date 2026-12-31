@@ -1,2 +1,2 @@
 # first-siem-deployment
-https://docs.google.com/document/d/1xHJy-QA6YZjledwudMwgFbUtdJIt5ufv9pwomkRQGZY/edit?usp=sharing
+[SIEM Cyber Security Blog.pdf](https://github.com/user-attachments/files/37061432/SIEM.Cyber.Security.Blog.pdf)
