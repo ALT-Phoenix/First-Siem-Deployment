@@ -1,4 +1,3 @@
-# first-siem-deployment
 # Navigating the Dark: My First Wazuh SIEM Deployment & Atomic Red Team Experiments
 
 *By Jeremiah Simmons*
